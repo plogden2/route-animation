@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GPX Route Animation</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="map">
+        <div id="route-loading" class="route-loading" hidden aria-live="polite" aria-busy="false">
+          <div class="route-loading-panel">
+            <div class="route-loading-spinner" aria-hidden="true"></div>
+            <p id="route-loading-text">Loading route…</p>
+          </div>
+        </div>
+      </div>
+      <aside id="sidebar">
+        <header>
+          <h1>Route Animation</h1>
+        </header>
+        <section id="file-section">
+          <label for="file-input">GPX file</label>
+          <input id="file-input" type="file" accept=".gpx,application/gpx+xml" />
+          <div id="drop-zone">Drop GPX here</div>
+        </section>
+        <section id="track-section" hidden>
+          <label for="track-select">Track</label>
+          <select id="track-select"></select>
+        </section>
+        <p id="error-message" role="alert" hidden></p>
+        <section id="transport">
+          <button type="button" id="btn-play" title="Play (Space)">Play</button>
+          <button type="button" id="btn-pause" title="Pause (Space)">Pause</button>
+          <button type="button" id="btn-restart" title="Restart (R)">Restart</button>
+          <label>
+            <input type="checkbox" id="loop-toggle" />
+            Loop (L)
+          </label>
+        </section>
+        <section id="timing-section">
+          <h2 class="section-heading">Timing</h2>
+          <p class="hint">Higher = faster (shorter phase). Hold stays fixed at 2.5s.</p>
+          <div class="phase-speed-row">
+            <label for="speed-intro">Start <span id="speed-intro-label">1×</span></label>
+            <input id="speed-intro" type="range" min="0.25" max="4" step="0.25" value="1" />
+          </div>
+          <div class="phase-speed-row">
+            <label for="speed-follow">Route follow <span id="speed-follow-label">1×</span></label>
+            <input id="speed-follow" type="range" min="0.25" max="4" step="0.25" value="1" />
+          </div>
+          <div class="phase-speed-row">
+            <label for="speed-outro">Outro <span id="speed-outro-label">1×</span></label>
+            <input id="speed-outro" type="range" min="0.25" max="4" step="0.25" value="1" />
+          </div>
+        </section>
+        <section id="zoom-section">
+          <label for="zoom-slider">Follow zoom <span id="zoom-label">z11.0</span></label>
+          <input id="zoom-slider" type="range" min="5" max="18" step="0.1" value="11" />
+          <p class="hint">Map zoom while following (right = closer).</p>
+          <label for="follow-tilt">Tilt <span id="follow-tilt-label">55°</span></label>
+          <input id="follow-tilt" type="range" min="0" max="85" step="1" value="55" />
+          <label for="camera-damping">Camera damping <span id="camera-damping-label">70</span></label>
+          <input id="camera-damping" type="range" min="0" max="100" step="1" value="70" />
+          <label for="rotation-limit">Rotation limit <span id="rotation-limit-label">120°/s</span></label>
+          <input id="rotation-limit" type="range" min="5" max="360" step="5" value="120" />
+          <label>
+            <input type="checkbox" id="rotation-angle-limit-toggle" />
+            Limit rotation angle
+          </label>
+          <div id="rotation-angle-row" class="rotation-angle-row" hidden>
+            <label for="rotation-angle-min">Min angle <span id="rotation-angle-min-label">90°</span></label>
+            <input id="rotation-angle-min" type="range" min="0" max="360" step="5" value="90" />
+            <label for="rotation-angle-max">Max angle <span id="rotation-angle-max-label">270°</span></label>
+            <input id="rotation-angle-max" type="range" min="0" max="360" step="5" value="270" />
+            <p class="hint">Set min and max both to 0° for north-up (fixed rotation).</p>
+          </div>
+          <p class="hint">Pan follows the route directly. Damping and rotation limit apply to tilt and bearing only.</p>
+        </section>
+        <section id="map-style-section">
+          <h2 class="section-heading">Map style</h2>
+          <label for="map-style-url">Mapbox style URL</label>
+          <input
+            id="map-style-url"
+            type="text"
+            class="map-style-input"
+            spellcheck="false"
+            placeholder="mapbox://styles/mapbox/outdoors-v12"
+          />
+          <div class="profile-actions">
+            <button type="button" id="btn-map-style-apply">Apply style</button>
+            <button type="button" id="btn-map-style-reset">Use default</button>
+          </div>
+          <p id="map-style-status" class="hint">Paste a mapbox:// or api.mapbox.com styles URL.</p>
+        </section>
+        <section id="terrain-section">
+          <label>
+            <input type="checkbox" id="terrain-toggle" />
+            Terrain
+          </label>
+          <div id="terrain-exaggeration-row" class="terrain-exaggeration-row" hidden>
+            <label for="terrain-exaggeration">Exaggeration <span id="terrain-exaggeration-label">1.5×</span></label>
+            <input id="terrain-exaggeration" type="range" min="0.5" max="20" step="0.1" value="1.5" />
+          </div>
+        </section>
+        <section id="appearance-section">
+          <div class="color-picker-block">
+            <span class="color-picker-heading">Ridden</span>
+            <div class="color-picker-hue-row">
+              <button type="button" id="swatch-ridden" class="color-swatch" title="Pick ridden color"></button>
+              <input id="color-ridden" type="color" class="color-input-native" value="#00d4aa" aria-label="Ridden color" />
+            </div>
+            <div class="opacity-row">
+              <label for="opacity-ridden">Transparency</label>
+              <input id="opacity-ridden" type="range" min="0" max="100" step="1" value="100" />
+              <span id="opacity-ridden-label" class="opacity-value">100%</span>
+            </div>
+          </div>
+          <div class="color-picker-block">
+            <span class="color-picker-heading">Unridden</span>
+            <div class="color-picker-hue-row">
+              <button type="button" id="swatch-unridden" class="color-swatch" title="Pick unridden color"></button>
+              <input id="color-unridden" type="color" class="color-input-native" value="#667085" aria-label="Unridden color" />
+            </div>
+            <div class="opacity-row">
+              <label for="opacity-unridden">Transparency</label>
+              <input id="opacity-unridden" type="range" min="0" max="100" step="1" value="100" />
+              <span id="opacity-unridden-label" class="opacity-value">100%</span>
+            </div>
+          </div>
+          <label>
+            <input type="checkbox" id="head-use-ridden" checked />
+            Use ridden color for head
+          </label>
+          <div id="head-color-block" class="color-picker-block" hidden>
+            <span class="color-picker-heading">Head color</span>
+            <div class="color-picker-hue-row">
+              <button type="button" id="swatch-head" class="color-swatch" title="Pick head color"></button>
+              <input id="color-head" type="color" class="color-input-native" value="#00d4aa" aria-label="Head color" />
+            </div>
+            <div class="opacity-row">
+              <label for="opacity-head">Transparency</label>
+              <input id="opacity-head" type="range" min="0" max="100" step="1" value="100" />
+              <span id="opacity-head-label" class="opacity-value">100%</span>
+            </div>
+          </div>
+          <label>
+            <input type="checkbox" id="head-toggle" checked />
+            Show head
+          </label>
+        </section>
+        <section id="start-section">
+          <label for="start-zoom-slider">Opening view zoom <span id="start-zoom-label">12</span></label>
+          <input id="start-zoom-slider" type="range" min="3" max="18" step="0.1" value="12" />
+          <p class="hint">Drag or click the map to pan the opening shot. Route always plays from the track start.</p>
+        </section>
+        <section id="profiles-section">
+          <h2 class="section-heading">Profiles</h2>
+          <label for="profile-select">Active profile</label>
+          <select id="profile-select"></select>
+          <div class="profile-actions">
+            <button type="button" id="btn-profile-save">Save</button>
+            <button type="button" id="btn-profile-save-defaults">Save as defaults</button>
+            <button type="button" id="btn-profile-new">New…</button>
+            <button type="button" id="btn-profile-rename">Rename…</button>
+            <button type="button" id="btn-profile-delete">Delete</button>
+          </div>
+          <div class="profile-actions">
+            <button type="button" id="btn-profile-export">Export JSON</button>
+            <label class="profile-import-label">
+              Import JSON
+              <input id="profile-import" type="file" accept="application/json,.json" hidden />
+            </label>
+          </div>
+          <p id="profile-status" class="hint"></p>
+        </section>
+        <section id="export-panel">
+          <h2>Export 4K</h2>
+          <p id="export-note"></p>
+          <label id="server-consent-label" hidden>
+            <input type="checkbox" id="server-consent" />
+            Upload GPX to server for rendering
+          </label>
+          <button type="button" id="btn-export-client">Export (browser)</button>
+          <button type="button" id="btn-export-server" hidden>Export (server)</button>
+          <progress id="export-progress" value="0" max="100" hidden></progress>
+          <a id="export-download" hidden download="route-animation.mp4">Download MP4</a>
+        </section>
+      </aside>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
