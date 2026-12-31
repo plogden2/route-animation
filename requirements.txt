@@ -1,0 +1,8 @@
+# Python dependencies for 4K route animation & overlay rendering
+fitparse>=1.2.0
+matplotlib>=3.8.0
+numpy>=1.26.0
+opencv-python>=4.9.0
+pillow>=10.0.0
+scipy>=1.11.0
+soundfile>=0.12.1

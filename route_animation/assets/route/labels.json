@@ -1,0 +1,18 @@
+{
+ "about": "The names drawn on the whole-route maps. regions: where each state or province name sits. route: the two ends of the race. days: the town each day starts and ends in, added as each day is confirmed (route_card places, or the rider); a day with no start takes the end of the day before.",
+ "route": {"start": "BANFF, ALBERTA", "finish": "ANTELOPE WELLS, NEW MEXICO"},
+ "regions": [
+  {"name": "BRITISH COLUMBIA", "lat": 50.3, "lon": -121.6},
+  {"name": "MONTANA", "lat": 47.3, "lon": -109.6},
+  {"name": "IDAHO", "lat": 44.2, "lon": -115.3},
+  {"name": "WYOMING", "lat": 43.3, "lon": -107.6},
+  {"name": "COLORADO", "lat": 39.2, "lon": -104.6},
+  {"name": "NEW MEXICO", "lat": 34.6, "lon": -105.6}
+ ],
+ "days": {
+  "1": {"start": "BANFF, ALBERTA", "end": "FERNIE, BRITISH COLUMBIA"},
+  "2": {"end": "WHITEFISH, MONTANA"},
+  "3": {"end": "OVANDO, MONTANA"},
+  "4": {"end": "HELENA, MONTANA"}
+ }
+}

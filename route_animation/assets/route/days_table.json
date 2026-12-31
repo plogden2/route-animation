@@ -1,0 +1,541 @@
+{
+ "days": [
+  {
+   "day": 1,
+   "covers": [
+    1
+   ],
+   "file": "td_day_1.fit",
+   "points": 607,
+   "km": 252.5,
+   "miles": 156.9,
+   "elapsed": "14:31",
+   "moving": "13:09",
+   "climb_m": 3534,
+   "climb_ft": 11590,
+   "lowest_m": 1301,
+   "highest_m": 2011,
+   "hours": 14.52,
+   "moving_hours": 13.15,
+   "start_clock": "2026-06-12 06:50 MDT",
+   "end_clock": "2026-06-12 21:21 MDT",
+   "start": [
+    51.17434,
+    -115.57263
+   ],
+   "end": [
+    49.5121,
+    -115.06054
+   ],
+   "file_km": 252.65,
+   "file_end_clock": "2026-06-12 21:43 MDT"
+  },
+  {
+   "day": 2,
+   "covers": [
+    2
+   ],
+   "file": "td_day_2.fit",
+   "points": 605,
+   "km": 339.8,
+   "miles": 211.1,
+   "elapsed": "20:03",
+   "moving": "18:00",
+   "climb_m": 4733,
+   "climb_ft": 15530,
+   "lowest_m": 769,
+   "highest_m": 1879,
+   "hours": 20.05,
+   "moving_hours": 17.99,
+   "start_clock": "2026-06-13 05:11 MDT",
+   "end_clock": "2026-06-14 01:14 MDT",
+   "start": [
+    49.5117,
+    -115.05994
+   ],
+   "end": [
+    48.39615,
+    -114.33377
+   ],
+   "file_km": 340.17,
+   "file_end_clock": "2026-06-14 01:34 MDT",
+   "from_previous_m": 54
+  },
+  {
+   "day": 3,
+   "covers": [
+    3
+   ],
+   "file": "td_day_3.fit",
+   "points": 608,
+   "km": 278.8,
+   "miles": 173.2,
+   "elapsed": "16:24",
+   "moving": "15:16",
+   "climb_m": 3654,
+   "climb_ft": 11990,
+   "lowest_m": 909,
+   "highest_m": 2020,
+   "hours": 16.4,
+   "moving_hours": 15.26,
+   "start_clock": "2026-06-14 07:21 MDT",
+   "end_clock": "2026-06-14 23:45 MDT",
+   "start": [
+    48.40001,
+    -114.33752
+   ],
+   "end": [
+    47.02033,
+    -113.13329
+   ],
+   "file_km": 278.88,
+   "file_end_clock": "2026-06-14 23:46 MDT",
+   "from_previous_m": 373
+  },
+  {
+   "day": 4,
+   "covers": [
+    4
+   ],
+   "file": "td_day_4.fit",
+   "points": 606,
+   "km": 163.7,
+   "miles": 101.7,
+   "elapsed": "12:31",
+   "moving": "9:18",
+   "climb_m": 2441,
+   "climb_ft": 8010,
+   "lowest_m": 1220,
+   "highest_m": 2057,
+   "hours": 12.52,
+   "moving_hours": 9.3,
+   "start_clock": "2026-06-15 07:50 MDT",
+   "end_clock": "2026-06-15 20:22 MDT",
+   "start": [
+    47.01954,
+    -113.13177
+   ],
+   "end": [
+    46.59202,
+    -112.03691
+   ],
+   "file_km": 163.77,
+   "file_end_clock": "2026-06-15 20:27 MDT",
+   "from_previous_m": 80
+  },
+  {
+   "day": 5,
+   "covers": [
+    5
+   ],
+   "file": "td_day_5.gpx",
+   "points": 603,
+   "km": 259.8,
+   "miles": 161.4,
+   "elapsed": "18:44",
+   "moving": "16:28",
+   "climb_m": 4332,
+   "climb_ft": 14210,
+   "lowest_m": 1238,
+   "highest_m": 2399,
+   "hours": 18.73,
+   "moving_hours": 16.47,
+   "start_clock": "2026-06-16 04:19 MDT",
+   "end_clock": "2026-06-16 23:03 MDT",
+   "start": [
+    46.59205,
+    -112.03693
+   ],
+   "end": [
+    45.45543,
+    -113.10942
+   ],
+   "file_km": 259.9,
+   "file_end_clock": "2026-06-16 23:09 MDT",
+   "from_previous_m": 58
+  },
+  {
+   "day": 6,
+   "covers": [
+    6
+   ],
+   "file": "td_day_6.fit",
+   "points": 604,
+   "km": 249.0,
+   "miles": 154.7,
+   "elapsed": "12:22",
+   "moving": "10:51",
+   "climb_m": 2024,
+   "climb_ft": 6640,
+   "lowest_m": 1750,
+   "highest_m": 2420,
+   "hours": 12.37,
+   "moving_hours": 10.85,
+   "start_clock": "2026-06-17 08:16 MDT",
+   "end_clock": "2026-06-17 20:38 MDT",
+   "start": [
+    45.45488,
+    -113.1105
+   ],
+   "end": [
+    44.60481,
+    -111.82418
+   ],
+   "file_km": 249.05,
+   "file_end_clock": "2026-06-17 20:38 MDT",
+   "from_previous_m": 195
+  },
+  {
+   "day": 7,
+   "covers": [
+    7
+   ],
+   "file": "td_day_7.fit",
+   "points": 608,
+   "km": 302.0,
+   "miles": 187.7,
+   "elapsed": "17:44",
+   "moving": "14:46",
+   "climb_m": 3077,
+   "climb_ft": 10100,
+   "lowest_m": 1625,
+   "highest_m": 2913,
+   "hours": 17.73,
+   "moving_hours": 14.77,
+   "start_clock": "2026-06-18 05:36 MDT",
+   "end_clock": "2026-06-18 23:19 MDT",
+   "start": [
+    44.60467,
+    -111.826
+   ],
+   "end": [
+    43.66908,
+    -109.946
+   ],
+   "file_km": 302.05,
+   "file_end_clock": "2026-06-18 23:20 MDT",
+   "from_previous_m": 196
+  },
+  {
+   "day": 8,
+   "covers": [
+    8
+   ],
+   "file": "td_day_8.fit",
+   "points": 605,
+   "km": 273.7,
+   "miles": 170.1,
+   "elapsed": "17:24",
+   "moving": "13:32",
+   "climb_m": 2708,
+   "climb_ft": 8890,
+   "lowest_m": 2134,
+   "highest_m": 2946,
+   "hours": 17.4,
+   "moving_hours": 13.54,
+   "start_clock": "2026-06-19 06:07 MDT",
+   "end_clock": "2026-06-19 23:31 MDT",
+   "start": [
+    43.66796,
+    -109.94559
+   ],
+   "end": [
+    42.49613,
+    -108.73188
+   ],
+   "file_km": 273.8,
+   "file_end_clock": "2026-06-19 23:32 MDT",
+   "from_previous_m": 89
+  },
+  {
+   "day": 9,
+   "covers": [
+    9
+   ],
+   "file": "td_day_9.fit",
+   "points": 607,
+   "km": 290.2,
+   "miles": 180.3,
+   "elapsed": "14:59",
+   "moving": "13:14",
+   "climb_m": 2476,
+   "climb_ft": 8120,
+   "lowest_m": 1969,
+   "highest_m": 2428,
+   "hours": 14.99,
+   "moving_hours": 13.23,
+   "start_clock": "2026-06-20 08:14 MDT",
+   "end_clock": "2026-06-20 23:13 MDT",
+   "start": [
+    42.49616,
+    -108.73187
+   ],
+   "end": [
+    40.85374,
+    -107.29015
+   ],
+   "file_km": 290.26,
+   "file_end_clock": "2026-06-20 23:14 MDT",
+   "from_previous_m": 83
+  },
+  {
+   "day": 10,
+   "covers": [
+    10
+   ],
+   "file": "td_day_10.fit",
+   "points": 607,
+   "km": 223.7,
+   "miles": 139.0,
+   "elapsed": "14:14",
+   "moving": "11:41",
+   "climb_m": 3470,
+   "climb_ft": 11380,
+   "lowest_m": 2020,
+   "highest_m": 2780,
+   "hours": 14.24,
+   "moving_hours": 11.68,
+   "start_clock": "2026-06-21 08:15 MDT",
+   "end_clock": "2026-06-21 22:29 MDT",
+   "start": [
+    40.85382,
+    -107.28958
+   ],
+   "end": [
+    40.05901,
+    -106.38756
+   ],
+   "file_km": 223.85,
+   "file_end_clock": "2026-06-21 22:42 MDT",
+   "from_previous_m": 22
+  },
+  {
+   "day": 11,
+   "covers": [
+    11
+   ],
+   "file": "td_day_11.fit",
+   "points": 602,
+   "km": 278.5,
+   "miles": 173.1,
+   "elapsed": "15:29",
+   "moving": "13:25",
+   "climb_m": 3196,
+   "climb_ft": 10490,
+   "lowest_m": 2177,
+   "highest_m": 3503,
+   "hours": 15.48,
+   "moving_hours": 13.42,
+   "start_clock": "2026-06-22 08:25 MDT",
+   "end_clock": "2026-06-22 23:54 MDT",
+   "start": [
+    40.06022,
+    -106.39702
+   ],
+   "end": [
+    38.52411,
+    -106.00773
+   ],
+   "file_km": 279.06,
+   "file_end_clock": "2026-06-23 00:06 MDT",
+   "from_previous_m": 678
+  },
+  {
+   "day": 12,
+   "covers": [
+    12
+   ],
+   "file": "td_day_12.fit",
+   "points": 608,
+   "km": 246.4,
+   "miles": 153.1,
+   "elapsed": "15:00",
+   "moving": "13:04",
+   "climb_m": 3076,
+   "climb_ft": 10090,
+   "lowest_m": 2180,
+   "highest_m": 3312,
+   "hours": 15.0,
+   "moving_hours": 13.07,
+   "start_clock": "2026-06-23 08:07 MDT",
+   "end_clock": "2026-06-23 23:07 MDT",
+   "start": [
+    38.52411,
+    -106.01278
+   ],
+   "end": [
+    37.67904,
+    -106.35184
+   ],
+   "file_km": 246.94,
+   "file_end_clock": "2026-06-23 23:21 MDT",
+   "from_previous_m": 43
+  },
+  {
+   "day": 13,
+   "covers": [
+    13,
+    14
+   ],
+   "file": "td_day_13.fit",
+   "points": 605,
+   "km": 407.7,
+   "miles": 253.3,
+   "elapsed": "38:50",
+   "moving": "28:03",
+   "climb_m": 6932,
+   "climb_ft": 22740,
+   "lowest_m": 1727,
+   "highest_m": 3657,
+   "hours": 38.84,
+   "moving_hours": 28.05,
+   "start_clock": "2026-06-24 08:15 MDT",
+   "end_clock": "2026-06-25 23:06 MDT",
+   "start": [
+    37.67859,
+    -106.34676
+   ],
+   "end": [
+    36.01338,
+    -106.96521
+   ],
+   "file_km": 408.31,
+   "file_end_clock": "2026-06-25 23:30 MDT",
+   "from_previous_m": 6,
+   "nights": [
+    {
+     "km": 193.55,
+     "stood_h": 1.47
+    }
+   ],
+   "parts": {
+    "14": 317
+   }
+  },
+  {
+   "day": 15,
+   "covers": [
+    15
+   ],
+   "file": "td_day_15.fit",
+   "points": 609,
+   "km": 305.4,
+   "miles": 189.8,
+   "elapsed": "15:20",
+   "moving": "13:07",
+   "climb_m": 2243,
+   "climb_ft": 7360,
+   "lowest_m": 1929,
+   "highest_m": 2347,
+   "hours": 15.33,
+   "moving_hours": 13.12,
+   "start_clock": "2026-06-26 09:26 MDT",
+   "end_clock": "2026-06-27 00:46 MDT",
+   "start": [
+    36.01639,
+    -106.96219
+   ],
+   "end": [
+    34.29929,
+    -108.13856
+   ],
+   "file_km": 305.46,
+   "file_end_clock": "2026-06-27 00:49 MDT",
+   "from_previous_m": 69
+  },
+  {
+   "day": 16,
+   "covers": [
+    16
+   ],
+   "file": "td_day_16.fit",
+   "points": 605,
+   "km": 281.5,
+   "miles": 174.9,
+   "elapsed": "22:19",
+   "moving": "17:10",
+   "climb_m": 3554,
+   "climb_ft": 11660,
+   "lowest_m": 1753,
+   "highest_m": 2517,
+   "hours": 22.32,
+   "moving_hours": 17.17,
+   "start_clock": "2026-06-27 06:37 MDT",
+   "end_clock": "2026-06-28 04:56 MDT",
+   "start": [
+    34.29918,
+    -108.13864
+   ],
+   "end": [
+    32.78282,
+    -108.26815
+   ],
+   "file_km": 281.51,
+   "file_end_clock": "2026-06-28 04:56 MDT",
+   "from_previous_m": 16
+  },
+  {
+   "day": 17,
+   "covers": [
+    17
+   ],
+   "file": "td_day_17.gpx",
+   "points": 611,
+   "km": 102.0,
+   "miles": 63.4,
+   "elapsed": "9:41",
+   "moving": "5:53",
+   "climb_m": 570,
+   "climb_ft": 1870,
+   "lowest_m": 1380,
+   "highest_m": 1863,
+   "hours": 9.68,
+   "moving_hours": 5.88,
+   "start_clock": "2026-06-28 11:11 MDT",
+   "end_clock": "2026-06-28 20:52 MDT",
+   "start": [
+    32.78306,
+    -108.2682
+   ],
+   "end": [
+    32.20227,
+    -108.42263
+   ],
+   "file_km": 102.0,
+   "file_end_clock": "2026-06-28 20:52 MDT",
+   "from_previous_m": 34
+  },
+  {
+   "day": 18,
+   "covers": [
+    18
+   ],
+   "file": "td_day_18.fit",
+   "points": 617,
+   "km": 122.4,
+   "miles": 76.1,
+   "elapsed": "6:56",
+   "moving": "6:02",
+   "climb_m": 679,
+   "climb_ft": 2230,
+   "lowest_m": 1336,
+   "highest_m": 1540,
+   "hours": 6.93,
+   "moving_hours": 6.04,
+   "start_clock": "2026-06-29 12:06 MDT",
+   "end_clock": "2026-06-29 19:02 MDT",
+   "start": [
+    32.20126,
+    -108.42398
+   ],
+   "end": [
+    31.33623,
+    -108.53133
+   ],
+   "file_km": 122.43,
+   "file_end_clock": "2026-06-29 19:02 MDT",
+   "from_previous_m": 169
+  }
+ ],
+ "no_ride_file": []
+}
