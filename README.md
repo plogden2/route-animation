@@ -67,6 +67,28 @@ Confirm the upload checkbox before **Export (server)**. See [specs/001-gpx-route
 - Plan: [specs/001-gpx-route-animation/plan.md](specs/001-gpx-route-animation/plan.md)
 - Quickstart: [specs/001-gpx-route-animation/quickstart.md](specs/001-gpx-route-animation/quickstart.md)
 - Constitution: [.specify/memory/constitution.md](.specify/memory/constitution.md)
+- Python 4K Route Animations & Overlays: [docs/route-animations.md](docs/route-animations.md)
+
+## Python 4K Route Animations & Overlays
+
+In addition to the browser Mapbox GL JS app, this repository includes the standalone `route_animation` Python package for offline/4K route videos and transparent ProRes 4444 telemetry overlays:
+
+- **Opening position map** (`python -m route_animation.day_map`)
+- **End-of-day & resupply recap cards** (`python -m route_animation.end_card`) with rider-field tracking (`python -m route_animation.riders`)
+- **Close-up detour loop maps** (`python -m route_animation.detour_map`)
+- **Transparent speedometer & elevation overlays** (`python -m route_animation.speedometer`, `python -m route_animation.elevation_overlay`)
+- **Track, place, border, and whole-route tools** (`python -m route_animation.route_card`, `python -m route_animation.route_data`)
+
+### Python setup & tests
+
+Requires Python 3.11+ and `ffmpeg` / `ffprobe` on `PATH`:
+
+```bash
+pip install -r requirements.txt
+python -m unittest discover -s tests/python
+```
+
+See [docs/route-animations.md](docs/route-animations.md) for visual rules and full CLI examples, and [data/README.md](data/README.md) for local tile/rider caches.
 
 ## Keyboard
 
