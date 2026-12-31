@@ -11,3 +11,19 @@ Thumbs.db
 .vscode/
 coverage/
 server/node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+tmp/
+
+# Local map/rider/render data (kept out of git; see data/README.md)
+/data/*
+!/data/README.md
+*.mp4
+*.mov
+*.wav
+*.partial.mp4
